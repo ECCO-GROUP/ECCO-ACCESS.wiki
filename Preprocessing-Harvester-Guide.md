@@ -1,8 +1,10 @@
 # ECCO Preprocessing Harvester Guide
-
+Table of Contents
   - [PODAAC](#podaac)
   - [NSIDC](#nsidc)
   - [OSISAF](#osisaf)
+<hr>
+
 ## PODAAC 
 *   Description
     *   PODAAC files are harvested by obtaining a data file’s OPeNDAP URL from a PODAAC XML tree. 
