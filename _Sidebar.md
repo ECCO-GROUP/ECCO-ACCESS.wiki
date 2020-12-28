@@ -1,9 +1,9 @@
 # ECCO Pipeline
 ## [Documentation](Documentation)	 
+### Guides
+### - [Pipeline Guide](Preprocessing-Pipeline-Guide)	
 
-### [Pipeline Guide](Preprocessing-Pipeline-Guide)	
-
-### [Harvester Guide](Preprocessing-Harvester-Guide)
+### - [Harvester Guide](Preprocessing-Harvester-Guide)
 
 
 # ECCO Cloud Utils
