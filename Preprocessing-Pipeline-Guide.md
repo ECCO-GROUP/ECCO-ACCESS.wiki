@@ -1,8 +1,16 @@
 # ECCO-ACCESS Pre-processing Pipeline Guide
-
+Table of Contents
+  - [Initial Steps](#initial-steps)
+    - [Solr](#solr)
+    - [Required Packages](#required-packages)
+    - [Repository](#repository)
+  - [Running Pipeline](#running-pipeline)
+    - [Pipeline Arguments](#pipeline-arguments)
+    - [Pipeline Prompts](#pipeline-prompts)
+    - [Options](#options)
+<hr>
 
 ##  Initial Steps
-
 
 ###  Solr 
 
@@ -145,5 +153,3 @@
         *   If “Y” is given for a specific dataset, the entire pipeline will run for that dataset.
         *   If “N” is given for a specific dataset, the pipeline is not run for that dataset and the next dataset is prompted for.
         *   If “E” is given, no more datasets are prompted for and the execution of this option is stopped.
-
-		
