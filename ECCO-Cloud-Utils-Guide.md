@@ -1,5 +1,18 @@
 # **ECCO-CLOUD-UTILS Documentation**
-
+Table of Contents
+  - [**generalized_functions.py**](#generalized_functionspy)
+    - [generalized_grid_product()](#generalized_grid_product)
+    - [generalized_transform_to_model_grid_solr()](#generalized_transform_to_model_grid_solr)
+    - [generalized_aggregate_and_save()](#generalized_aggregate_and_save)
+  - [**records&#46;py**](#recordspy)
+    - [make_empty_record()](#make_empty_record)
+    - [save_to_disk()](#save_to_disk)
+  - [**mapping&#46;py**](#mappingpy)
+    - [transform_to_target_grid()](#transform_to_target_grid)
+    - [find_mappings_from_source_to_target()](#find_mappings_from_source_to_target)
+  - [**specific_functions.py**](#specific_functionspy)
+    - [Pre-Transformation Functions](#pre-transformation-functions)
+    - [Post-Transformation Functions](#post-transformation-functions)
 
 
 ## **generalized_functions.py**
@@ -273,4 +286,17 @@
 *   seaice_concentration_to_fraction():
     *   This function is used for seaice datasets. If the field is “ice_conc”, the unit attribute is set to “1” and each value is converted to a fractional value instead of percentage.
 *   MEaSUREs_fix_time():
-    *   This function is used for the MEaSUREs dataset. It takes the time given by the dataset, removes everything but the date and sets that as the new start_time. Then adds one day and sets that as the new end_time. These new time values are then used for the time_start and time_end value in the data array.
+    *   This function is used for the MEaSUREs dataset. It takes the time given by the dataset, removes everything but the date and sets that as the new start_time. Then adds one day and sets that as the new end_time. These new time values are then used for the time_start and time_end value in the data array.- [**ECCO-CLOUD-UTILS Documentation**](#ecco-cloud-utils-documentation)
+  - [**generalized_functions.py**](#generalized_functionspy)
+    - [generalized_grid_product()](#generalized_grid_product)
+    - [generalized_transform_to_model_grid_solr()](#generalized_transform_to_model_grid_solr)
+    - [generalized_aggregate_and_save()](#generalized_aggregate_and_save)
+  - [**records&#46;py**](#recordspy)
+    - [make_empty_record()](#make_empty_record)
+    - [save_to_disk()](#save_to_disk)
+  - [**mapping&#46;py**](#mappingpy)
+    - [transform_to_target_grid()](#transform_to_target_grid)
+    - [find_mappings_from_source_to_target()](#find_mappings_from_source_to_target)
+  - [**specific_functions.py**](#specific_functionspy)
+    - [Pre-Transformation Functions](#pre-transformation-functions)
+    - [Post-Transformation Functions](#post-transformation-functions)
