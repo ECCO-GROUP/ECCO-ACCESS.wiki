@@ -1,5 +1,5 @@
 # ECCO Pipeline
-## [Documentation](Documentation)	 
+### - [Documentation](Documentation)	 
 ### Guides
 ### - [Pipeline Guide](Preprocessing-Pipeline-Guide)	
 
