@@ -108,24 +108,16 @@ Solr is an indexing search platform, meaning it has fast lookup speed, and is us
     *   Stored information
         *   type, dataset, name, long_name, standard_name, units, id, and \_version\_
 
-
-
-
-
 *   Harvested
-
 
     *   1 **harvested** type entry per harvested granule
     *   Stored information
         *   type, dataset, date, source, modified_time, checksum, pre_transformation_file_path, harvest_success, filename, file_size, download_time, id, and \_version\_
 
 
-
-
 *   Transformation
 
-
-    *   1 **transformation** type entry per** **grid/field** **combination per harvested granule per dataset
+    *   1 **transformation** type entry per **grid/field** combination per harvested granule per dataset
     *   Stored information
         *   type, dataset, date, pre_transformation_file_path, origin_checksum, grid_name, field, transformation_in_progress, success, id, filename, transformation_file_path, transformation_completed, transformation_checksum, transformation_version, and \_version\_
 
@@ -147,7 +139,7 @@ Solr is an indexing search platform, meaning it has fast lookup speed, and is us
 *   Descendants
 
 
-    *   1 **descendants** type entry per harvested** **granule
+    *   1 **descendants** type entry per harvested **granule**
     *   Provides information on how that granule has been used, where it has been used, and what it’s current status is in the preprocessing pipeline.
     *   Stored information
         *   type, dataset, date, filename, source, harvest_success, pre_transformation_file_path, all_transformations_success, [grid_name_field]\_transformation_file_path (all transformation file paths), all_aggregation_success, [grid_name_field]\_aggregated_[time_format_file_type]_path (all aggregated file paths that this file was included in), id, and \_version\_
@@ -203,26 +195,31 @@ Solr is an indexing search platform, meaning it has fast lookup speed, and is us
                     
 
 
-            *   The **q box** value “*:*” denotes that the query should return all documents.
+            *   The **q box** value “\*:\*” denotes that the query should return all documents.
             *   The **fq box** value “type_s:dataset” denotes that the query should be filtered for only documents that satisfy the condition that the document field “type_s” is equal to “dataset”
             *   The rows entry is changed from the default of 10 to the max of 30000, to avoid handling pagination 
             *   More information about building queries can be found here: [http://www.solrtutorial.com/solr-query-syntax.html](http://www.solrtutorial.com/solr-query-syntax.html)
         *   The **Documents** tab provides an update interface used for deleting or updating documents
             *   The interface can accommodate multiple syntaxes. As an example to delete all documents from the AVHRR dataset using **XML**:
-
-
-
                 *   Set the Document Type to either XML or Solr Command
-                *   &lt;delete>&lt;query>dataset_s:*AVHRR*&lt;/query>&lt;/delete>
+                *   &lt;delete>&lt;query>dataset_s:\*AVHRR\*&lt;/query>&lt;/delete>
 
                 and using **JSON**:
 
+                *   Set the Document Type to either JSON or Solr Command 
+                *   {'delete': {'query': 'dataset_s:\*AVHRR\*'}}
 
+            *   To delete all documents (!!) **XML**:
+                *   Set the Document Type to either XML or Solr Command
+                *   &lt;delete>&lt;query>\*:\*&lt;/query>&lt;/delete>
 
-
+                and using **JSON**:
 
                 *   Set the Document Type to either JSON or Solr Command 
-                *   {'delete': {'query': 'dataset_s:*AVHRR*'}}
+                *   {'delete': {'query': '\*:\*'}}
+
+
+
 *   Solr uses dynamic field typing. A field definition ends in a shorthand for the type of that field. For example **field1_s** is of type **string**, while **field2_i** is of type **int**. Some field types can contain multiple values, for example **field3_ss** would effectively hold a list of strings.
 
 
@@ -230,8 +227,6 @@ Solr is an indexing search platform, meaning it has fast lookup speed, and is us
     *   See “Dynamic Fields” section of [http://yonik.com/solr-tutorial/](http://yonik.com/solr-tutorial/)
 
 ## Solr Querying and Updating in the code 
-
-
 
 *   The pipeline utilizes two functions (solr_query, solr_update) to perform REST API calls.
 *   solr_query:
